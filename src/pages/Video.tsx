@@ -12,7 +12,7 @@ export default function Video() {
   const fuente = local ?? (mp4ok ? RUTA_MP4 : undefined)
   return (
     <div className="mx-auto max-w-4xl px-4 py-12">
-      <Reveal><h1 className="font-display text-4xl font-extrabold">Video del proyecto</h1><p className="mt-2 text-ink-700">Espacio para la presentación en video del sistema.</p></Reveal>
+      <Reveal><h1 className="font-display text-4xl font-extrabold">Video del proyecto</h1><p className="mt-2 text-ink-700">Espacio para la presentación en video de como realizar los diagramas, con programas.</p></Reveal>
       <div className="mt-8 card overflow-hidden">
         {ID_YOUTUBE ? <div className="aspect-video"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${ID_YOUTUBE}`} title="Video del proyecto" allowFullScreen /></div>
           : fuente ? <video key={fuente} className="aspect-video w-full bg-black" controls src={fuente} onError={() => { if (!local) setMp4ok(false) }} />
