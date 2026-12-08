@@ -2,9 +2,9 @@ import { useState } from 'react'
 import { Film, Upload } from 'lucide-react'
 import { Reveal } from '../components/ui'
 
-/** Para usar un video propio: coloque el archivo en public/video/presentacion.mp4 o pegue un enlace de YouTube en ID_YOUTUBE. */
+
 const RUTA_MP4 = './video/presentacion.mp4'
-const ID_YOUTUBE = '' // ejemplo: 'dQw4w9WgXcQ'
+const ID_YOUTUBE = 'z-o1aEBmyTg' // ejemplo: 'dQw4w9WgXcQ'
 
 export default function Video() {
   const [local, setLocal] = useState<string>()
