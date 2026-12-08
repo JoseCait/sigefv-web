@@ -3,7 +3,7 @@ import { Pencil, Check, Info } from 'lucide-react'
 import { Reveal } from '../components/ui'
 
 const CLAVE = 'sigefv-creditos'
-const BASE = { integrantes: 'Torrez Fernandez Carlos Daniel\nCoronel Quisbert Fernando Jose\nGonzales Condori Heynar Alan', docente: 'Miguel Cotaña Mier', carrera: 'Informatica', institucion: 'Universidad Mayor de San Andres' }
+const BASE = { integrantes: 'Torrez Fernandez Carlos Daniel.\nCoronel Quisbert Fernando Jose\nGonzales Condori Heynar Alan', docente: 'Miguel Cotaña Mier', carrera: 'Informatica', institucion: 'Universidad Mayor de San Andres' }
 const TECNO = ['React 18', 'TypeScript', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Lucide React', 'Recharts', 'Mermaid', 'jsPDF y xlsx (exportación)', 'LocalStorage (persistencia)']
 
 export default function Acerca() {
