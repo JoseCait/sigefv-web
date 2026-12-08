@@ -3,7 +3,7 @@ import { Pencil, Check, Info } from 'lucide-react'
 import { Reveal } from '../components/ui'
 
 const CLAVE = 'sigefv-creditos'
-const BASE = { integrantes: 'Integrante 1\nIntegrante 2\nIntegrante 3', docente: 'Nombre del docente', carrera: 'Nombre de la carrera', institucion: 'Nombre de la universidad' }
+const BASE = { integrantes: 'Fernando Coronel\nIntegrante 2\nIntegrante 3', docente: 'Nombre del docente', carrera: 'Nombre de la carrera', institucion: 'Nombre de la universidad' }
 const TECNO = ['React 18', 'TypeScript', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Lucide React', 'Recharts', 'Mermaid', 'jsPDF y xlsx (exportación)', 'LocalStorage (persistencia)']
 
 export default function Acerca() {
@@ -22,7 +22,7 @@ export default function Acerca() {
           <div><div className="text-xs font-semibold uppercase tracking-wide text-ink-500">Proyecto</div><div className="font-display text-lg font-bold">Sistema de Trazabilidad de Lotes y Control Preventivo de Vencimientos</div></div>
           <div><div className="text-xs font-semibold uppercase tracking-wide text-ink-500">Asignatura</div>Análisis y Diseño de Sistemas</div>
           <div><div className="text-xs font-semibold uppercase tracking-wide text-ink-500">Empresa de referencia</div>Hipermaxi S.A.</div>
-          <div><div className="text-xs font-semibold uppercase tracking-wide text-ink-500">Lugar y fecha</div>La Paz, Bolivia · septiembre de 2026</div>
+          <div><div className="text-xs font-semibold uppercase tracking-wide text-ink-500">Lugar y fecha</div>La Paz, Bolivia · diciembre de 2026</div>
         </div></Reveal>
         <Reveal delay={0.08}><div className="card p-6 h-full space-y-4">
           <div className="flex items-center justify-between"><h2 className="font-display font-bold">Créditos académicos</h2>
