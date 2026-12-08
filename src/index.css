@@ -1,0 +1,35 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/plus-jakarta-sans';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-ink-50 text-ink-900 font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-display; }
+  :focus-visible { @apply outline-none ring-2 ring-maxi-500 ring-offset-2 ring-offset-white; }
+}
+@layer components {
+  .card { @apply rounded-2xl bg-white shadow-soft border border-ink-200/70; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed active:scale-[.98]; }
+  .btn-primary { @apply btn bg-maxi-600 text-white hover:bg-maxi-700 shadow-sm hover:shadow-lift; }
+  .btn-sun { @apply btn bg-sun-400 text-maxi-900 hover:bg-sun-500; }
+  .btn-ghost { @apply btn bg-white text-ink-700 border border-ink-200 hover:border-maxi-300 hover:text-maxi-700; }
+  .btn-danger { @apply btn bg-white text-maxi-700 border border-maxi-200 hover:bg-maxi-50; }
+  .input { @apply w-full rounded-xl border border-ink-200 bg-white px-3 py-2.5 text-sm placeholder:text-ink-300 focus:border-maxi-400 focus:outline-none focus:ring-2 focus:ring-maxi-200 disabled:bg-ink-100; }
+  .label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-ink-500; }
+  .th { @apply px-3 py-2.5 text-left text-xs font-semibold uppercase tracking-wide text-ink-500 bg-ink-50 whitespace-nowrap; }
+  .td { @apply px-3 py-3 text-sm align-middle; }
+}
+.mermaid-host svg { max-width: 100%; height: auto; }
+.mermaid-host .label, .mermaid-host .label * { text-transform: none; letter-spacing: normal; }
+@media print {
+  body * { visibility: hidden; }
+  .print-area, .print-area * { visibility: visible; }
+  .print-area { position: absolute; left: 0; top: 0; width: 100%; padding: 24px; background: white; }
+  .no-print { display: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
